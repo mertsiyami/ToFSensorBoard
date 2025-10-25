@@ -1,0 +1,215 @@
+(footprint "SOT23"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "<b>SMALL OUTLINE TRANSISTOR</b><p>reflow soldering")
+	(property "Reference" "REF**"
+		(at 3.813035 -1.779415 0)
+		(layer "F.SilkS")
+		(uuid "65fc7fe3-746b-421b-ad46-9317682b2866")
+		(effects
+			(font
+				(size 0.800638 0.800638)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SOT23"
+		(at 0.12719 2.77275 0)
+		(layer "F.Fab")
+		(uuid "76a5cad0-af0c-4138-b8db-0f8b86b4289d")
+		(effects
+			(font
+				(size 0.640961 0.640961)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "76dfd03c-73e4-4b3b-8792-fafcdc622ad7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1ee846f3-0024-4219-9cf8-a57b0435e207")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.4224 -0.6604)
+		(end -0.7636 -0.6604)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8c07a4e3-cb61-4bca-9d4f-d9833d2d384b")
+	)
+	(fp_line
+		(start -1.4224 0.1524)
+		(end -1.4224 -0.6604)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c41c86c4-7cfa-4512-a665-71ee2447db6b")
+	)
+	(fp_line
+		(start 0.7636 -0.6604)
+		(end 1.4224 -0.6604)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "54315a93-26f9-4227-b55c-d4112bfdd104")
+	)
+	(fp_line
+		(start 1.4224 -0.6604)
+		(end 1.4224 0.1524)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f54b6617-0ecc-46ec-8601-b482bda812d6")
+	)
+	(fp_poly
+		(pts
+			(xy -0.50011 -0.3) (xy 0.5001 -0.3) (xy 0.5001 0.300006) (xy -0.50011 0.300006)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "6acb2043-0517-4968-9a4b-3a8a2b6ce775")
+	)
+	(fp_line
+		(start -1.4224 -0.6604)
+		(end 1.4224 -0.6604)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e848b34b-700f-43ca-a751-3b9e70089827")
+	)
+	(fp_line
+		(start -1.4224 0.6604)
+		(end -1.4224 -0.6604)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f0063cde-bcce-4354-b42d-7143fd9fe540")
+	)
+	(fp_line
+		(start 1.4224 -0.6604)
+		(end 1.4224 0.6604)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8a939ec6-34f1-499e-85f4-93e79286179f")
+	)
+	(fp_line
+		(start 1.4224 0.6604)
+		(end -1.4224 0.6604)
+		(stroke
+			(width 0.2032)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d0a8607a-b053-4247-a875-e46419f555eb")
+	)
+	(fp_poly
+		(pts
+			(xy -1.16904 0.7112) (xy -0.7112 0.7112) (xy -0.7112 1.29611) (xy -1.16904 1.29611)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "57aba324-29d7-4182-b8ef-93e81a526bdf")
+	)
+	(fp_poly
+		(pts
+			(xy -0.228768 -1.2954) (xy 0.2286 -1.2954) (xy 0.2286 -0.711723) (xy -0.228768 -0.711723)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "e83a710a-bffb-4c03-9b3e-d7b83255c5ac")
+	)
+	(fp_poly
+		(pts
+			(xy 0.711233 0.7112) (xy 1.1684 0.7112) (xy 1.1684 1.29546) (xy 0.711233 1.29546)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "aaa5331a-fd0e-4fb3-85b1-c9a6893006d0")
+	)
+	(pad "1" smd rect
+		(at -0.95 1.1)
+		(size 1 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "ffb2e77b-8bdd-47c0-9f8a-cabd71b65b1b")
+	)
+	(pad "2" smd rect
+		(at 0.95 1.1)
+		(size 1 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "f7fc4585-be18-4df7-a7f1-da79fe06a20e")
+	)
+	(pad "3" smd rect
+		(at 0 -1.1)
+		(size 1 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "d0d7d1cf-ba15-48ac-817c-48ddb54ce12d")
+	)
+	(embedded_fonts no)
+	(model "/Users/mertsiyamiyavuz/Desktop/SayısalDonanımTasarımıPCB/ToFBoard3D/SOT-23_MCC.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
